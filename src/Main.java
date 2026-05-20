@@ -11,10 +11,10 @@ public class Main{
         double[] hist2 = {6.0, 6.2, 6.5};
 
         //Crear objetos
-        Estudiante e1 = new Estudiante("Ana", "3 Medio", mate1, leng1, cien1, hist1);
-        Estudiante e2 = new Estudiante("Luis", "3 Medio", mate2, leng2, cien2, hist2 );
-        Estudiante e3 = new Estudiante("Juan", "4 Medio");
-        Estudiante e4 = new Estudiante();
+        estudiantE e1 = new estudiantE("Ana", "3 Medio", mate1, leng1, cien1, hist1);
+        estudiantE e2 = new estudiantE("Luis", "3 Medio", mate2, leng2, cien2, hist2 );
+        estudiantE e3 = new estudiantE("Juan", "4 Medio");
+        estudiantE e4 = new estudiantE();
 
     }
 }
